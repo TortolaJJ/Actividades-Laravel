@@ -1,16 +1,43 @@
 
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto</title>
-</head>
-<body>
-    <h1>Contacto</h1>
+@extends('layouts.app')
 
-    <p>Bienvenido a la página de contacto de mi proyecto.
-    Aquí se podrá encontrar información para ponerse
-    en contacto conmigo próximamente.</p>
-</body>
-</html>
+@section('title', 'Contacto | Viajes Horizonte')
+
+@section('content')
+
+    <section class="contact">
+        <h1>Contacta con nosotros</h1>
+
+        <p>Estamos aquí para ayudarte a organizar tu próximo viaje.</p>
+
+        <div class="contact-info">
+
+            <p>
+                <strong>Teléfono:</strong>
+                <a href="tel:+34910000000">910 000 000</a>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:info@viajeshorizonte.example">
+                    info@viajeshorizonte.example
+                </a>
+            </p>
+
+            <p>
+                <strong>Dirección:</strong>
+                Calle Mayor, 10, Madrid
+            </p>
+
+        </div>
+
+        <div class="map">
+            <img
+                src="{{ asset('images/mapa.jpg') }}"
+                alt="Mapa de ubicación de Viajes Horizonte"
+            >
+        </div>
+
+    </section>
+
+@endsection

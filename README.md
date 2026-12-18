@@ -51,3 +51,52 @@ Primera versión de la actividad completada. El proyecto continuará ampliándos
 ## Autoría
 
 Proyecto académico realizado como parte de las actividades de Laravel.
+
+---
+
+# Tema 3: Agencia de Viajes - Viajes Horizonte
+
+En esta actividad se ha desarrollado una página web para una agencia de viajes ficticia llamada Viajes Horizonte, utilizando Laravel 12, Blade, HTML y CSS.
+
+## Contenidos trabajados
+
+- Creación de una plantilla común con Blade.
+- Creación de parciales para la barra de navegación y el pie de página.
+- Creación de componentes Blade anónimos y reutilizables.
+- Diseño de tarjetas para mostrar destinos turísticos.
+- Creación de las páginas Inicio, Servicios y Contacto.
+- Configuración de rutas.
+- Aplicación de estilos CSS.
+- Diseño responsive para adaptar la web a móviles y tabletas.
+
+## Destinos turísticos
+
+- París.
+- Roma.
+- Londres.
+
+## Estructura de las vistas
+
+```text
+resources/views/
+├── layouts/
+│   └── app.blade.php
+├── partials/
+│   ├── navbar.blade.php
+│   └── footer.blade.php
+├── components/
+│   └── card.blade.php
+├── home.blade.php
+├── services.blade.php
+└── contact.blade.php
+```
+
+## Rutas configuradas
+
+- `/` — Página de inicio.
+- `/services` — Página de servicios.
+- `/contact` — Página de contacto.
+
+## Estilos
+
+Se ha creado una hoja de estilos CSS propia para mejorar el diseño visual de la web y adaptarla a diferentes tamaños de pantalla.
