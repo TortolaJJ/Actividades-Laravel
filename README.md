@@ -100,3 +100,29 @@ resources/views/
 ## Estilos
 
 Se ha creado una hoja de estilos CSS propia para mejorar el diseño visual de la web y adaptarla a diferentes tamaños de pantalla.
+
+## Tema 4: Migraciones y Modelos en Laravel
+
+En esta práctica se han trabajado las migraciones y los modelos de Laravel 12 utilizando Eloquent ORM.
+
+### Actividades realizadas
+
+- Creación de la migración `create_employees_table` para generar la tabla `employees`.
+- Definición de los campos `emp_id`, `emp_firstname`, `emp_lastname`, `emp_birth_date` y `emp_hire_date`.
+- Creación de la migración `add_salary_to_employees_table` para incorporar el campo `salary`.
+- Ejecución de las migraciones y comprobación de su estado mediante `php artisan migrate:status`.
+- Creación del modelo `Employee` con la configuración de la tabla, clave primaria y atributos asignables mediante `$fillable`.
+- Creación de una ruta temporal `/crear-empleado` para insertar un registro de prueba utilizando `Employee::create()`.
+- Verificación del registro insertado mediante Eloquent y Tinker.
+
+### Archivos principales
+
+- `src/database/migrations/`: migraciones de la tabla de empleados y del campo salario.
+- `src/app/Models/Employee.php`: modelo Employee.
+- `src/routes/web.php`: ruta de prueba para crear un empleado.
+
+### Resultado
+
+Se han ejecutado correctamente las dos migraciones y se ha comprobado la creación del empleado de prueba.
+
+La aplicación utiliza actualmente SQLite como base de datos.
